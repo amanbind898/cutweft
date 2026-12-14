@@ -1,0 +1,62 @@
+{
+  "name": "cutweft",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Local-first video editor with keyframes, portable projects and browser export",
+  "type": "module",
+  "scripts": {
+    "dev": "remotion studio",
+    "render": "node scripts/render.mjs",
+    "still": "remotion still ShortVideo out/check.png --scale=0.4",
+    "typecheck": "tsc --noEmit",
+    "voice": "node --use-system-ca --import tsx scripts/voice.mts",
+    "voice:import": "node --import tsx scripts/import-voice.mts",
+    "voice:web": "node --import tsx scripts/web-voice.mts",
+    "timing:placeholder": "node --import tsx scripts/placeholder-timing.mts",
+    "stickers": "node scripts/get-stickers.mjs",
+    "sfx": "node scripts/build-pro-sfx.mjs",
+    "check": "node --import tsx scripts/check.mts",
+    "chapters": "node --import tsx scripts/chapters.mts",
+    "check:all": "node --import tsx scripts/check.mts url-shortener",
+    "template:reset": "node --import tsx scripts/reset-template.mts",
+    "editor": "node scripts/editor.mjs",
+    "editor:build": "node scripts/editor.mjs --build",
+    "editor:test": "node scripts/editor-smoke.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "5.2.5",
+    "@react-three/fiber": "8.17.10",
+    "@remotion/bundler": "4.0.536",
+    "@remotion/cli": "4.0.536",
+    "@remotion/google-fonts": "4.0.536",
+    "@remotion/media": "4.0.536",
+    "@remotion/paths": "4.0.536",
+    "@remotion/player": "4.0.536",
+    "@remotion/renderer": "4.0.536",
+    "@remotion/three": "4.0.536",
+    "@remotion/web-renderer": "4.0.536",
+    "@remotion/zod-types": "4.0.536",
+    "esbuild": "0.28.1",
+    "lucide-react": "0.468.0",
+    "pixi.js": "8.6.6",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.536",
+    "three": "0.169.0",
+    "undici": "7.30.1",
+    "zod": "4.5.4"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.3",
+    "@types/react-dom": "18.3.7",
+    "@types/three": "0.169.0",
+    "meshoptimizer": "0.22.0",
+    "playwright-core": "^1.65.1",
+    "tsx": "4.19.2",
+    "typescript": "5.5.4"
+  },
+  "engines": {
+    "node": ">=22.14"
+  }
+}

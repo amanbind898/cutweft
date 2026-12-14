@@ -1,0 +1,4 @@
+# Optional Python tools for background matting and Blender MCP integration
+rembg[cpu]>=2.0.59
+onnxruntime>=1.19.0
+blender-mcp>=1.2.0

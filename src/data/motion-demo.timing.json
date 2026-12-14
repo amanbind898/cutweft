@@ -1,0 +1,45 @@
+{
+  "total": 17.3,
+  "scenes": [
+    {
+      "start": 0,
+      "end": 4.38,
+      "sentences": [
+        {
+          "start": 0.5,
+          "dur": 3.73
+        }
+      ]
+    },
+    {
+      "start": 4.38,
+      "end": 8.2,
+      "sentences": [
+        {
+          "start": 5.18,
+          "dur": 2.87
+        }
+      ]
+    },
+    {
+      "start": 8.2,
+      "end": 12.02,
+      "sentences": [
+        {
+          "start": 9,
+          "dur": 2.87
+        }
+      ]
+    },
+    {
+      "start": 12.02,
+      "end": 17.3,
+      "sentences": [
+        {
+          "start": 12.82,
+          "dur": 2.73
+        }
+      ]
+    }
+  ]
+}
